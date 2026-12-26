@@ -1,0 +1,19 @@
+# Dependencias y resultado de la compilación
+/node_modules
+/dist
+/coverage
+*.tsbuildinfo
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Herramientas locales
+.codegraph/
+
+# Registros, editores y sistema operativo
+*.log
+/.idea
+.vscode/
+.DS_Store
